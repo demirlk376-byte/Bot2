@@ -1,6 +1,6 @@
 # 📊 Paper Demo V2 — Teknik + Makro Filtre
 
-Son güncelleme: **2026-11-29 20:10 UTC** · Fear & Greed: **11 (Korku)**
+Son güncelleme: **2026-11-30 02:32 UTC** · Fear & Greed: **19 (Korku)**
 
 V1 (saf teknik) ile karşılaştırma: makro filtre sinyali ONAYLAMAK için gerekli.
 
