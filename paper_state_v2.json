@@ -9,26 +9,26 @@
       "skipped": 39
     },
     "ETH": {
-      "balance": 9627.824438133695,
-      "position": {
-        "direction": 1,
-        "entry": 1615.2,
-        "sl": 1580.2013361275797,
-        "tp": 1673.531106454034,
-        "qty": 2.9803815125475777,
-        "atr": 11.666221290806787,
-        "entry_ts": "2026-11-29T10:00:00+00:00",
-        "fng_at_entry": 11,
-        "funding_at_entry": -1e-05
-      },
-      "n_trades": 46,
-      "n_wins": 22,
-      "total_pnl": -372.1755618663026,
+      "balance": 9799.71305473786,
+      "position": null,
+      "n_trades": 47,
+      "n_wins": 23,
+      "total_pnl": -200.28694526213826,
       "skipped": 42
     },
     "SOL": {
       "balance": 9648.368961469825,
-      "position": null,
+      "position": {
+        "direction": -1,
+        "entry": 73.92,
+        "sl": 76.33384756320355,
+        "tp": 69.89692072799409,
+        "qty": 65.26223594067793,
+        "atr": 0.8046158544011827,
+        "entry_ts": "2026-12-01T03:00:00+00:00",
+        "fng_at_entry": 12,
+        "funding_at_entry": 0.0001
+      },
       "n_trades": 50,
       "n_wins": 22,
       "total_pnl": -351.63103853017776,

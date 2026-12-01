@@ -425,3 +425,4 @@ ts,coin,direction,entry,atr,fng,funding,macro_ok,macro_reason
 2026-11-29T10:00:00+00:00,SOL,LONG,69.38,67.7152,72.1547,0.5549,11,-8.7e-05,True,F&G=11 (korku→long uygun)
 2026-11-29T10:00:00+00:00,BNB,LONG,542.69,534.5978,556.1769,2.6974,11,0.0,True,F&G=11 (korku→long uygun)
 2026-11-29T10:00:00+00:00,XRP,LONG,0.9161,0.8986,0.9453,0.0058,11,-5.3e-05,True,F&G=11 (korku→long uygun)
+2026-12-01T03:00:00+00:00,SOL,SHORT,73.92,76.3338,69.8969,0.8046,12,0.0001,True,karma: funding=+0.0100% (long ağırlıklı→short uygun) | F&G=12 (korku ortamında short riskli)
