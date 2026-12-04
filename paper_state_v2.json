@@ -2,7 +2,17 @@
   "coins": {
     "BTC": {
       "balance": 9888.560278460218,
-      "position": null,
+      "position": {
+        "direction": 1,
+        "entry": 48973.1,
+        "sl": 45615.81386909581,
+        "tp": 54568.57688484032,
+        "qty": 0.088362,
+        "atr": 1119.095376968064,
+        "entry_ts": "2026-12-04T18:00:00+00:00",
+        "fng_at_entry": 6,
+        "funding_at_entry": 0.0001
+      },
       "n_trades": 58,
       "n_wins": 28,
       "total_pnl": -111.43972153978191,
@@ -18,7 +28,17 @@
     },
     "SOL": {
       "balance": 9909.046947364963,
-      "position": null,
+      "position": {
+        "direction": 1,
+        "entry": 62.45,
+        "sl": 58.643904487221164,
+        "tp": 68.79349252129806,
+        "qty": 78.104033,
+        "atr": 1.268698504259613,
+        "entry_ts": "2026-12-04T18:00:00+00:00",
+        "fng_at_entry": 6,
+        "funding_at_entry": 0.0001
+      },
       "n_trades": 51,
       "n_wins": 23,
       "total_pnl": -90.95305263503934,
@@ -26,7 +46,17 @@
     },
     "BNB": {
       "balance": 10616.613111628707,
-      "position": null,
+      "position": {
+        "direction": 1,
+        "entry": 481.43,
+        "sl": 456.8993180432596,
+        "tp": 522.3144699279007,
+        "qty": 11.0261233321861,
+        "atr": 8.176893985580136,
+        "entry_ts": "2026-12-04T18:00:00+00:00",
+        "fng_at_entry": 6,
+        "funding_at_entry": 0.0
+      },
       "n_trades": 56,
       "n_wins": 30,
       "total_pnl": 616.6131116287087,
@@ -34,7 +64,17 @@
     },
     "XRP": {
       "balance": 9850.517340912911,
-      "position": null,
+      "position": {
+        "direction": 1,
+        "entry": 0.7784,
+        "sl": 0.7299269299421527,
+        "tp": 0.8591884500964122,
+        "qty": 6096.488625,
+        "atr": 0.016157690019282443,
+        "entry_ts": "2026-12-04T18:00:00+00:00",
+        "fng_at_entry": 6,
+        "funding_at_entry": 7.5e-05
+      },
       "n_trades": 53,
       "n_wins": 27,
       "total_pnl": -149.48265908708726,

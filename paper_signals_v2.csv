@@ -429,3 +429,7 @@ ts,coin,direction,entry,atr,fng,funding,macro_ok,macro_reason
 2026-12-01T22:00:00+00:00,BTC,LONG,59841.7,58309.265,62395.7584,510.8117,12,2.6e-05,True,F&G=12 (korku→long uygun)
 2026-12-01T22:00:00+00:00,ETH,LONG,1662.38,1611.4328,1747.292,16.9824,12,5.5e-05,True,F&G=12 (korku→long uygun)
 2026-12-01T22:00:00+00:00,XRP,LONG,0.9473,0.9218,0.9897,0.0085,12,9.8e-05,True,F&G=12 (korku→long uygun)
+2026-12-04T18:00:00+00:00,BTC,LONG,48973.1,45615.8139,54568.5769,1119.0954,6,0.0001,True,karma: F&G=6 (korku→long uygun) | funding=+0.0100% (long ağırlıklı→long riskli)
+2026-12-04T18:00:00+00:00,SOL,LONG,62.45,58.6439,68.7935,1.2687,6,0.0001,True,karma: F&G=6 (korku→long uygun) | funding=+0.0100% (long ağırlıklı→long riskli)
+2026-12-04T18:00:00+00:00,BNB,LONG,481.43,456.8993,522.3145,8.1769,6,0.0,True,F&G=6 (korku→long uygun)
+2026-12-04T18:00:00+00:00,XRP,LONG,0.7784,0.7299,0.8592,0.0162,6,7.5e-05,True,F&G=6 (korku→long uygun)
