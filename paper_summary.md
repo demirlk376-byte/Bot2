@@ -1,15 +1,15 @@
 # 📊 Paper Demo Durumu
 
-Son güncelleme: **2026-12-17 05:13 UTC**
+Son güncelleme: **2026-12-17 12:39 UTC**
 
 Gerçek para YOK — her coin $10,000 sanal bakiyeyle başlar. Amaç: hangi
 coinde edge GERÇEKTEN var, körlemesine değil veriyle görmek.
 
 | Coin | Bakiye | Getiri | Trade | Kazanma % | Açık pozisyon | Aday? |
 |------|--------|--------|-------|-----------|---------------|-------|
-| BTC | $10,066 | +0.7% | 78 | 47% | 🟢 LONG | ✅ |
-| ETH | $9,947 | -0.5% | 76 | 45% | 🟢 LONG | ❌ |
-| SOL | $11,080 | +10.8% | 74 | 47% | 🟢 LONG | ✅ |
+| BTC | $10,384 | +3.8% | 79 | 48% | — | ✅ |
+| ETH | $10,288 | +2.9% | 77 | 45% | — | ✅ |
+| SOL | $11,404 | +14.0% | 75 | 48% | — | ✅ |
 | BNB | $11,152 | +11.5% | 71 | 51% | — | ✅ |
 | XRP | $9,398 | -6.0% | 75 | 49% | — | ❌ |
 

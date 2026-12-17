@@ -1,57 +1,27 @@
 {
   "coins": {
     "BTC": {
-      "balance": 9779.832738337402,
-      "position": {
-        "direction": 1,
-        "entry": 42865.3,
-        "sl": 41226.82216567031,
-        "tp": 45596.09639054949,
-        "qty": 0.1140763360846349,
-        "atr": 546.1592781098972,
-        "entry_ts": "2026-12-16T16:00:00+00:00",
-        "fng_at_entry": 6,
-        "funding_at_entry": 6.4e-05
-      },
-      "n_trades": 60,
-      "n_wins": 29,
-      "total_pnl": -220.16726166259826,
+      "balance": 10089.3337147674,
+      "position": null,
+      "n_trades": 61,
+      "n_wins": 30,
+      "total_pnl": 89.33371476739961,
       "skipped": 39
     },
     "ETH": {
-      "balance": 9647.616464916087,
-      "position": {
-        "direction": 1,
-        "entry": 1311.93,
-        "sl": 1257.7536712042952,
-        "tp": 1402.2238813261747,
-        "qty": 3.6768792789691855,
-        "atr": 18.058776265234926,
-        "entry_ts": "2026-12-16T16:00:00+00:00",
-        "fng_at_entry": 6,
-        "funding_at_entry": 4e-06
-      },
-      "n_trades": 48,
-      "n_wins": 23,
-      "total_pnl": -352.3835350839119,
+      "balance": 9977.620242948766,
+      "position": null,
+      "n_trades": 49,
+      "n_wins": 24,
+      "total_pnl": -22.379757051234094,
       "skipped": 43
     },
     "SOL": {
-      "balance": 9873.229446451009,
-      "position": {
-        "direction": 1,
-        "entry": 53.76,
-        "sl": 51.86180596948765,
-        "tp": 56.923656717520586,
-        "qty": 91.82691077428395,
-        "atr": 0.6327313435041175,
-        "entry_ts": "2026-12-16T16:00:00+00:00",
-        "fng_at_entry": 6,
-        "funding_at_entry": 6.1e-05
-      },
-      "n_trades": 53,
-      "n_wins": 24,
-      "total_pnl": -126.77055354899363,
+      "balance": 10161.705521917322,
+      "position": null,
+      "n_trades": 54,
+      "n_wins": 25,
+      "total_pnl": 161.70552191731917,
       "skipped": 29
     },
     "BNB": {

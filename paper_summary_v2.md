@@ -1,14 +1,14 @@
 # 📊 Paper Demo V2 — Teknik + Makro Filtre
 
-Son güncelleme: **2026-12-17 05:13 UTC** · Fear & Greed: **8 (Korku)**
+Son güncelleme: **2026-12-17 12:39 UTC** · Fear & Greed: **8 (Korku)**
 
 V1 (saf teknik) ile karşılaştırma: makro filtre sinyali ONAYLAMAK için gerekli.
 
 | Coin | Bakiye | Getiri | Trade | Kazanma % | Atlanan | Aday? |
 |------|--------|--------|-------|-----------|---------|-------|
-| BTC | $9,780 | -2.2% | 60 | 48% | 39 | ❌ |
-| ETH | $9,648 | -3.5% | 48 | 48% | 43 | ❌ |
-| SOL | $9,873 | -1.3% | 53 | 45% | 29 | ❌ |
+| BTC | $10,089 | +0.9% | 61 | 49% | 39 | ✅ |
+| ETH | $9,978 | -0.2% | 49 | 49% | 43 | ❌ |
+| SOL | $10,162 | +1.6% | 54 | 46% | 29 | ✅ |
 | BNB | $10,629 | +6.3% | 58 | 53% | 21 | ✅ |
 | XRP | $9,553 | -4.5% | 54 | 50% | 33 | ❌ |
 
