@@ -440,3 +440,5 @@ ts,coin,direction,entry,atr,fng,funding,macro_ok,macro_reason
 2026-12-16T16:00:00+00:00,BTC,LONG,42865.3,41226.8222,45596.0964,546.1593,6,6.4e-05,True,F&G=6 (korku→long uygun)
 2026-12-16T16:00:00+00:00,ETH,LONG,1311.93,1257.7537,1402.2239,18.0588,6,4e-06,True,F&G=6 (korku→long uygun)
 2026-12-16T16:00:00+00:00,SOL,LONG,53.76,51.8618,56.9237,0.6327,6,6.1e-05,True,F&G=6 (korku→long uygun)
+2026-12-18T18:00:00+00:00,BTC,SHORT,45786.8,563.4798,10,4.9e-05,False,çelişki: F&G=10 (korku ortamında short riskli)
+2026-12-18T18:00:00+00:00,SOL,SHORT,57.91,0.7043,10,2.6e-05,False,çelişki: F&G=10 (korku ortamında short riskli)
