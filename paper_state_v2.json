@@ -22,7 +22,7 @@
       "n_trades": 54,
       "n_wins": 25,
       "total_pnl": 161.70552191731917,
-      "skipped": 30
+      "skipped": 31
     },
     "BNB": {
       "balance": 10628.583042386656,
@@ -30,7 +30,7 @@
       "n_trades": 58,
       "n_wins": 31,
       "total_pnl": 628.5830423866566,
-      "skipped": 21
+      "skipped": 22
     },
     "XRP": {
       "balance": 9553.162721092182,

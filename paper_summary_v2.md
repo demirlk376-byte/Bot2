@@ -1,6 +1,6 @@
 # 📊 Paper Demo V2 — Teknik + Makro Filtre
 
-Son güncelleme: **2026-12-20 07:46 UTC** · Fear & Greed: **13 (Korku)**
+Son güncelleme: **2026-12-20 14:10 UTC** · Fear & Greed: **13 (Korku)**
 
 V1 (saf teknik) ile karşılaştırma: makro filtre sinyali ONAYLAMAK için gerekli.
 
@@ -8,8 +8,8 @@ V1 (saf teknik) ile karşılaştırma: makro filtre sinyali ONAYLAMAK için gere
 |------|--------|--------|-------|-----------|---------|-------|
 | BTC | $10,089 | +0.9% | 61 | 49% | 40 | ✅ |
 | ETH | $9,978 | -0.2% | 49 | 49% | 43 | ❌ |
-| SOL | $10,162 | +1.6% | 54 | 46% | 30 | ✅ |
-| BNB | $10,629 | +6.3% | 58 | 53% | 21 | ✅ |
+| SOL | $10,162 | +1.6% | 54 | 46% | 31 | ✅ |
+| BNB | $10,629 | +6.3% | 58 | 53% | 22 | ✅ |
 | XRP | $9,553 | -4.5% | 54 | 50% | 33 | ❌ |
 
 **Atlanan:** makro filtre sinyali reddettiğinde artar. Eğer V2 daha az trade ama daha yüksek WR gösterirse filtre işe yarıyor.
