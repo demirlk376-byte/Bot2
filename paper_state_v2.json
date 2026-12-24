@@ -1,21 +1,11 @@
 {
   "coins": {
     "BTC": {
-      "balance": 9953.462536395275,
-      "position": {
-        "direction": -1,
-        "entry": 48741.6,
-        "sl": 50639.839268777425,
-        "tp": 45577.86788537096,
-        "qty": 0.10210438861665677,
-        "atr": 632.7464229258089,
-        "entry_ts": "2026-12-22T22:00:00+00:00",
-        "fng_at_entry": 12,
-        "funding_at_entry": 0.0001
-      },
-      "n_trades": 62,
+      "balance": 9922.182448525007,
+      "position": null,
+      "n_trades": 63,
       "n_wins": 30,
-      "total_pnl": -46.53746360472451,
+      "total_pnl": -77.81755147499207,
       "skipped": 40
     },
     "ETH": {
@@ -27,57 +17,27 @@
       "skipped": 44
     },
     "SOL": {
-      "balance": 9992.182723545393,
-      "position": {
-        "direction": -1,
-        "entry": 61.77,
-        "sl": 64.30446798668311,
-        "tp": 57.5458866888615,
-        "qty": 80.88216548118336,
-        "atr": 0.8448226622277006,
-        "entry_ts": "2026-12-22T22:00:00+00:00",
-        "fng_at_entry": 12,
-        "funding_at_entry": 0.0001
-      },
-      "n_trades": 55,
-      "n_wins": 25,
-      "total_pnl": -7.817276454609214,
+      "balance": 10061.37482788525,
+      "position": null,
+      "n_trades": 56,
+      "n_wins": 26,
+      "total_pnl": 61.37482788524795,
       "skipped": 31
     },
     "BNB": {
-      "balance": 10628.583042386656,
-      "position": {
-        "direction": -1,
-        "entry": 467.49,
-        "sl": 481.3625238170132,
-        "tp": 444.3691269716447,
-        "qty": 11.367711654138757,
-        "atr": 4.624174605671063,
-        "entry_ts": "2026-12-22T22:00:00+00:00",
-        "fng_at_entry": 12,
-        "funding_at_entry": 0.0003
-      },
-      "n_trades": 58,
-      "n_wins": 31,
-      "total_pnl": 628.5830423866566,
+      "balance": 10684.444250280174,
+      "position": null,
+      "n_trades": 59,
+      "n_wins": 32,
+      "total_pnl": 684.4442502801744,
       "skipped": 22
     },
     "XRP": {
-      "balance": 9419.633265889475,
-      "position": {
-        "direction": -1,
-        "entry": 0.7894,
-        "sl": 0.8175232690600649,
-        "tp": 0.7425278848998919,
-        "qty": 5966.324592025257,
-        "atr": 0.00937442302002162,
-        "entry_ts": "2026-12-22T22:00:00+00:00",
-        "fng_at_entry": 12,
-        "funding_at_entry": 0.0001
-      },
-      "n_trades": 55,
+      "balance": 9306.753507097144,
+      "position": null,
+      "n_trades": 56,
       "n_wins": 27,
-      "total_pnl": -580.3667341105219,
+      "total_pnl": -693.2464929028522,
       "skipped": 33
     }
   }
