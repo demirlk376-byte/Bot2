@@ -453,3 +453,6 @@ ts,coin,direction,entry,atr,fng,funding,macro_ok,macro_reason
 2026-12-22T22:00:00+00:00,SOL,SHORT,61.77,64.3045,57.5459,0.8448,12,0.0001,True,karma: funding=+0.0100% (long ağırlıklı→short uygun) | F&G=12 (korku ortamında short riskli)
 2026-12-22T22:00:00+00:00,BNB,SHORT,467.49,481.3625,444.3691,4.6242,12,0.0003,True,karma: funding=+0.0300% (long ağırlıklı→short uygun) | F&G=12 (korku ortamında short riskli)
 2026-12-22T22:00:00+00:00,XRP,SHORT,0.7894,0.8175,0.7425,0.0094,12,0.0001,True,karma: funding=+0.0100% (long ağırlıklı→short uygun) | F&G=12 (korku ortamında short riskli)
+2026-12-27T07:00:00+00:00,BTC,SHORT,49578.3,272.3871,16,4.4e-05,False,çelişki: F&G=16 (korku ortamında short riskli)
+2026-12-27T07:00:00+00:00,ETH,SHORT,1590.33,9.3095,16,9e-06,False,çelişki: F&G=16 (korku ortamında short riskli)
+2026-12-27T07:00:00+00:00,BNB,SHORT,470.53,2.0765,16,1.4e-05,False,çelişki: F&G=16 (korku ortamında short riskli)

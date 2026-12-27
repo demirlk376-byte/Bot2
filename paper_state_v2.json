@@ -6,7 +6,7 @@
       "n_trades": 63,
       "n_wins": 30,
       "total_pnl": -77.81755147499207,
-      "skipped": 40
+      "skipped": 41
     },
     "ETH": {
       "balance": 9818.471019890503,
@@ -14,7 +14,7 @@
       "n_trades": 50,
       "n_wins": 24,
       "total_pnl": -181.528980109496,
-      "skipped": 44
+      "skipped": 45
     },
     "SOL": {
       "balance": 10061.37482788525,
@@ -30,7 +30,7 @@
       "n_trades": 59,
       "n_wins": 32,
       "total_pnl": 684.4442502801744,
-      "skipped": 22
+      "skipped": 23
     },
     "XRP": {
       "balance": 9306.753507097144,
