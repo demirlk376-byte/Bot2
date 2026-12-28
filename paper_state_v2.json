@@ -43,21 +43,11 @@
       "skipped": 23
     },
     "XRP": {
-      "balance": 9306.753507097144,
-      "position": {
-        "direction": 1,
-        "entry": 0.789,
-        "sl": 0.7691600395867572,
-        "tp": 0.8220666006887382,
-        "qty": 5897.815910707949,
-        "atr": 0.0066133201377476265,
-        "entry_ts": "2026-12-27T23:00:00+00:00",
-        "fng_at_entry": 13,
-        "funding_at_entry": 5e-06
-      },
-      "n_trades": 56,
+      "balance": 9187.903124689525,
+      "position": null,
+      "n_trades": 57,
       "n_wins": 27,
-      "total_pnl": -693.2464929028522,
+      "total_pnl": -812.0968753104727,
       "skipped": 33
     }
   }
