@@ -458,3 +458,4 @@ ts,coin,direction,entry,atr,fng,funding,macro_ok,macro_reason
 2026-12-27T07:00:00+00:00,BNB,SHORT,470.53,2.0765,16,1.4e-05,False,çelişki: F&G=16 (korku ortamında short riskli)
 2026-12-27T23:00:00+00:00,BNB,LONG,464.42,456.0359,478.3935,2.7947,13,3.2e-05,True,F&G=13 (korku→long uygun)
 2026-12-27T23:00:00+00:00,XRP,LONG,0.789,0.7692,0.8221,0.0066,13,5e-06,True,F&G=13 (korku→long uygun)
+2026-12-29T17:00:00+00:00,SOL,LONG,59.08,57.5906,61.5623,0.4965,12,0.0,True,F&G=12 (korku→long uygun)
