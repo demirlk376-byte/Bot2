@@ -35,21 +35,11 @@
       "skipped": 31
     },
     "BNB": {
-      "balance": 10684.444250280174,
-      "position": {
-        "direction": 1,
-        "entry": 464.42,
-        "sl": 456.0358904784359,
-        "tp": 478.39351586927364,
-        "qty": 11.502997556393106,
-        "atr": 2.794703173854721,
-        "entry_ts": "2026-12-27T23:00:00+00:00",
-        "fng_at_entry": 13,
-        "funding_at_entry": 3.2e-05
-      },
-      "n_trades": 59,
+      "balance": 10599.732357279707,
+      "position": null,
+      "n_trades": 60,
       "n_wins": 32,
-      "total_pnl": 684.4442502801744,
+      "total_pnl": 599.7323572797068,
       "skipped": 23
     },
     "XRP": {
