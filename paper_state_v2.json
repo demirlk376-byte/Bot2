@@ -27,21 +27,11 @@
       "skipped": 45
     },
     "SOL": {
-      "balance": 10270.693035795583,
-      "position": {
-        "direction": 1,
-        "entry": 59.43,
-        "sl": 57.66280674578695,
-        "tp": 62.37532209035507,
-        "qty": 86.41000366646124,
-        "atr": 0.5890644180710147,
-        "entry_ts": "2027-01-01T21:00:00+00:00",
-        "fng_at_entry": 19,
-        "funding_at_entry": 5e-06
-      },
-      "n_trades": 57,
+      "balance": 10115.966262247644,
+      "position": null,
+      "n_trades": 58,
       "n_wins": 27,
-      "total_pnl": 270.69303579557936,
+      "total_pnl": 115.9662622476404,
       "skipped": 31
     },
     "BNB": {
